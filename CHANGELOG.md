@@ -1,5 +1,8 @@
 # CHANGELOG
 
+## v0.1.3
+- Update dependencies.
+
 ## v0.1.2
 ### Changes
 - Don't use vendored lua.
